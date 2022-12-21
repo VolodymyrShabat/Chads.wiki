@@ -1,6 +1,8 @@
 # Threat Modeling summary
 ## Thread Model Diagram
 ![image](https://user-images.githubusercontent.com/57983869/209003015-15289037-6d1f-4ef4-b108-c9b02ffcf195.png)
+***
+
 
 * Interaction: `HTTPS` 
 
@@ -19,10 +21,14 @@
 | Category  | Description | Control category | Effort |
 | ------------- | ------------- | ------------- |-------------|
 | Brute force attack  | Attacker force of a countinius amount of authentication forms to steal an account. | Data | Medium|
+***
+
 
 * Interaction: `browser manipulations`
 
 ![image](https://user-images.githubusercontent.com/57983869/209002492-ccc6bebe-ffdf-48be-ae04-8b7896ebc298.png)
+***
+
 
 3. An adversary can spam with registration requests.
 
@@ -41,10 +47,14 @@
 | Category  | Description | Control category | Effort |
 | ------------- | ------------- | ------------- |-------------|
 | Denial of service | Attacker spam system with confirming of the phone number requests. | Technology | High |
+***
+
 
 * Interaction: `Save`
 
 ![image](https://user-images.githubusercontent.com/57983869/209003091-fb3a13b7-29d8-4512-9c42-2f3338c7adb5.png)
+***
+
 
 6. An adversary may directly connect to the DB server.
 
@@ -75,10 +85,14 @@
 | Category  | Description | Control category | Effort |
 | ------------- | ------------- | ------------- |-------------|
 | Spoofing | An adversary can gain unauthorized access to database server due to bad CORS configuration, or its absence. | Technology | Low |
+***
+
 
 * Interaction: `HTTPS`
 
 ![image](https://user-images.githubusercontent.com/57983869/209005458-30354792-66dc-4fdc-9f23-241785ee2199.png)
+***
+
 
 11. An adversary may block access to the Go API from React API through a denial of service attack.
 
@@ -91,3 +105,5 @@
 | Category  | Description | Control category | Effort |
 | ------------- | ------------- | ------------- |-------------|
 | Spoofing | An adversary can steal private users data by using man-in-the-middle-attack. | Data | High |
+***
+
