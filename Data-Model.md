@@ -112,12 +112,12 @@
 * What kind of data our system collects?
 > * User phone number, address and name in order to identify users.
 > * Password, special keys in order to login or confirm actions inside system.
->*  Transactions, deposits and cards info and history.
+> * Transactions, deposits and cards info and history.
 * Where users data is stored?
 > * All users data is stored inside highly secured dedicated SQL server.
 > * Tokens and other browser history are stored inside coockies and cache.
-> * How user can manipulate his data?
-> *All users can change their private data, except phone number and email address. This changes require admins support, in order to prevent scams and other possible manipulations.
+* How user can manipulate his data?
+> * All users can change their private data, except phone number and email address. This changes require admins support, in order to prevent scams and other possible manipulations.
 * For how much time all data is saved?
 >  * Mostly of users data will be saved for 5 years, but transactions history is saved for 10 years.
 * Is it possible for bank to share users information with other organisations?
