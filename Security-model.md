@@ -103,3 +103,17 @@
 | Spoofing | An adversary can steal private users data by using man-in-the-middle-attack. | Data | High |
 ***
 
+Migitaion plans of potentional risks
+| Risk | Solution |
+| ------------- | ------------- |
+| Denial of service | Restrict amount of possible request for user, add auto ip blocker|
+| Spoofing | Use some additional security protocols(https,ftps) and ssl non-self signed certificates|
+| Code stealing | Use private repositories instead of using open sourse platforms |
+| Man-in-the-middle attack | Use request and data validation on the server side |
+| SQL injection | Add aditional penetration testing, do not use 3rd sides non-secure libraries |
+| Account creation spamming | Allow to create account only after phone number verification |
+| Account stealing | Enable 2FA during sign up, create regex rules for password |
+| Unauthorized manipulation with user data | Provide access to database server only for admin users |
+| Deletion of cron tasks, during server crash | Save cron tasks inside database, or inside cloud |
+
+
