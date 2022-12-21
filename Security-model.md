@@ -11,3 +11,8 @@ Interaction: HTTPS
 | Category  | Description | Control category | Effort |
 | ------------- | ------------- | ------------- |-------------|
 | Denial of service  | An adversary may block access to the React APIthrough a denial of service attack. | Technology | High |
+
+2.  An adversary can gain sensitive information about user
+| Category  | Description | Control category | Effort |
+| ------------- | ------------- | ------------- |-------------|
+| Brute force attack  | Attacker force of a countinius amount of authentication forms to steal an account. | Data | High |
