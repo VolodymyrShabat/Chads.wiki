@@ -1,4 +1,4 @@
-Entities: 
+## Entities: 
 
 * CardNames 
 
@@ -101,5 +101,5 @@ Entities:
 > Message (varchar) – defines type of transaction(transfer funds, deposit, etc) 
 
 > Comment (varchar) - optional message, that sender can create 
-## ER DIAGRAM
+## ER Diagram
 ![image](https://user-images.githubusercontent.com/57983869/208984058-85469745-d433-4077-92c1-d5c14f8fde1e.png)
