@@ -10,7 +10,7 @@
 
 * Card: 
 
-`> ID(int) - identifier of card entity `
+`> ID(int( - identifier of card entity `
 
 `> BankAccountID(int) – pointer to an existing bank account `
 
@@ -103,6 +103,3 @@
 `> Comment (varchar) - optional message, that sender can create` 
 ## ER Diagram
 ![image](https://user-images.githubusercontent.com/57983869/208984058-85469745-d433-4077-92c1-d5c14f8fde1e.png)
-## Data policy
-* How do we use collected information about users?
-
