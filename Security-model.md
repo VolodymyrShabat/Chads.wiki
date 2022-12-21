@@ -55,3 +55,37 @@ Interaction: Save
 | Category  | Description | Control category | Effort |
 | ------------- | ------------- | ------------- |-------------|
 | Evaluation of Privilege |Due to lack of restriction or firewall, access to database can be get by the attacker, which will cause unauthorized access to all data.| Data | Medium |
+
+8. An adversary can get access to private data of users by using SQL injection.
+
+| Category  | Description | Control category | Effort |
+| ------------- | ------------- | ------------- |-------------|
+| Evaluation of Privilege |SQL injection allows an attacker to interfere with the queries that an application makes to its database. It generally allows an attacker to view data that they are not normally able to retrieve. This might include data belonging to other users, or any other data that the application itself is able to access. In many cases, an attacker can modify or delete this data, causing persistent changes to the application's content or behavior.| Data | High |
+
+9. An adversary may read private users information that is stored in Database server.
+
+| Category  | Description | Control category | Effort |
+| ------------- | ------------- | ------------- |-------------|
+| Evaluation of Privilege |An adversary may read private users information that is stored in Database server.| Data | Low |
+
+10. An adversary can gain unauthorized access to database server due to bad CORS configuration, or its absence.
+
+| Category  | Description | Control category | Effort |
+| ------------- | ------------- | ------------- |-------------|
+| Spoofing | An adversary can gain unauthorized access to database server due to bad CORS configuration, or its absence. | Technology | Low |
+
+Interaction: HTTPS
+
+![image](https://user-images.githubusercontent.com/57983869/209005458-30354792-66dc-4fdc-9f23-241785ee2199.png)
+
+11. An adversary may block access to the Go API from React API through a denial of service attack.
+
+| Category  | Description | Control category | Effort |
+| ------------- | ------------- | ------------- |-------------|
+| Denial of service | An adversary may block access to the Go API from React API through a denial of service attack. | Technology | Medium |
+
+12. An adversary can steal private users data by using man-in-the-middle-attack.
+
+| Category  | Description | Control category | Effort |
+| ------------- | ------------- | ------------- |-------------|
+| Spoofing | An adversary can steal private users data by using man-in-the-middle-attack. | Data | High |
