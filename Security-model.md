@@ -16,4 +16,4 @@ Interaction: HTTPS
 
 | Category  | Description | Control category | Effort |
 | ------------- | ------------- | ------------- |-------------|
-| Brute force attack  | Attacker force of a countinius amount of authentication forms to steal an account. | Data | High |
+| Brute force attack  | Attacker force of a countinius amount of authentication forms to steal an account. | Data | Medium|
