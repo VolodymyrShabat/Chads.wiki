@@ -7,7 +7,6 @@
 * Interaction: `HTTPS` 
 
 ![image](https://user-images.githubusercontent.com/57983869/208998797-75ffceb8-4162-41cd-a352-0e45ad401c6b.png)
-***
 
 
 1. An adversary may block access to the application or API hosted on API through a denial of service attack
@@ -27,7 +26,6 @@
 * Interaction: `browser manipulations`
 
 ![image](https://user-images.githubusercontent.com/57983869/209002492-ccc6bebe-ffdf-48be-ae04-8b7896ebc298.png)
-***
 
 
 3. An adversary can spam with registration requests.
@@ -53,7 +51,6 @@
 * Interaction: `Save`
 
 ![image](https://user-images.githubusercontent.com/57983869/209003091-fb3a13b7-29d8-4512-9c42-2f3338c7adb5.png)
-***
 
 
 6. An adversary may directly connect to the DB server.
@@ -91,7 +88,6 @@
 * Interaction: `HTTPS`
 
 ![image](https://user-images.githubusercontent.com/57983869/209005458-30354792-66dc-4fdc-9f23-241785ee2199.png)
-***
 
 
 11. An adversary may block access to the Go API from React API through a denial of service attack.
