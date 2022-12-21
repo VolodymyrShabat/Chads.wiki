@@ -105,10 +105,10 @@
 ![image](https://user-images.githubusercontent.com/57983869/208984058-85469745-d433-4077-92c1-d5c14f8fde1e.png)
 ## Data policy
 * How do we use collected users' information?
- ** Use cases for authentication and authorization.
-> * * Our system uses some information for confirmation users' identity, in order to prevent money machinations
-> * * Security purposes(confirmation transaction, etc).
-> * * We also use bank history of users when create decisions about loans.
+> * Use cases for authentication and authorization.
+> * Our system uses some information for confirmation users' identity, in order to prevent money machinations
+> * Security purposes(confirmation transaction, etc).
+> * We also use bank history of users when create decisions about loans.
 * What kind of data our system collects?
 > User phone number, address and name in order to identify users.
 > Password, special keys in order to login or confirm actions inside system.
