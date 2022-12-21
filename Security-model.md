@@ -103,7 +103,7 @@
 | Spoofing | An adversary can steal private users data by using man-in-the-middle-attack. | Data | High |
 ***
 
-Migitaion plans of potentional risks
+## Migitaion plans of potentional risks
 | Risk | Solution |
 | ------------- | ------------- |
 | Denial of service | Restrict amount of possible request for user, add auto ip blocker|
