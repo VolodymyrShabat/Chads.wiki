@@ -116,7 +116,7 @@
 * Where users data is stored?
 > * All users data is stored inside highly secured dedicated SQL server.
 > * Tokens and other browser history are stored inside coockies and cache.
-* How user can manipulate his data?
+* How user can manipulate with his data?
 > * All users can change their private data, except phone number and email address. This changes require admins support, in order to prevent scams and other possible manipulations.
 * For how much time all data is saved?
 >  * Mostly of users data will be saved for 5 years, but transactions history is saved for 10 years.
