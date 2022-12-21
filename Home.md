@@ -22,3 +22,5 @@ Here is its models:
 [Security model](https://github.com/VolodymyrShabat/Chads/wiki/Security-model)
 
 ***
+
+[Resiliency model](https://github.com/VolodymyrShabat/Chads/wiki/Resiliency-Model)
