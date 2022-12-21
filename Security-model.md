@@ -2,7 +2,7 @@
 ## Thread Model Diagram
 ![image](https://user-images.githubusercontent.com/57983869/209003015-15289037-6d1f-4ef4-b108-c9b02ffcf195.png)
 
-Interaction: HTTPS 
+* Interaction: `HTTPS` 
 
 ![image](https://user-images.githubusercontent.com/57983869/208998797-75ffceb8-4162-41cd-a352-0e45ad401c6b.png)
 
@@ -18,7 +18,7 @@ Interaction: HTTPS
 | ------------- | ------------- | ------------- |-------------|
 | Brute force attack  | Attacker force of a countinius amount of authentication forms to steal an account. | Data | Medium|
 
-Interaction: browser manipulations
+* Interaction: `browser manipulations`
 
 ![image](https://user-images.githubusercontent.com/57983869/209002492-ccc6bebe-ffdf-48be-ae04-8b7896ebc298.png)
 
@@ -40,7 +40,7 @@ Interaction: browser manipulations
 | ------------- | ------------- | ------------- |-------------|
 | Denial of service | Attacker spam system with confirming of the phone number requests. | Technology | High |
 
-Interaction: Save
+* Interaction: `Save`
 
 ![image](https://user-images.githubusercontent.com/57983869/209003091-fb3a13b7-29d8-4512-9c42-2f3338c7adb5.png)
 
@@ -74,7 +74,7 @@ Interaction: Save
 | ------------- | ------------- | ------------- |-------------|
 | Spoofing | An adversary can gain unauthorized access to database server due to bad CORS configuration, or its absence. | Technology | Low |
 
-Interaction: HTTPS
+* Interaction: `HTTPS`
 
 ![image](https://user-images.githubusercontent.com/57983869/209005458-30354792-66dc-4fdc-9f23-241785ee2199.png)
 
