@@ -2,11 +2,11 @@
 
 * CardNames 
 
-> ID(int) - identifier of card name entity 
+* > ID(int) - identifier of card name entity 
 
-> CardName(varchar) – defines name of a card 
+* > CardName(varchar) – defines name of a card 
 
-> Fee(double) - defines how much fee card have during transactions 
+* > Fee(double) - defines how much fee card have during transactions 
 
 * Card: 
 
