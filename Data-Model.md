@@ -10,7 +10,7 @@
 
 * Card: 
 
-`> ID(int( - identifier of card entity `
+`> ID(int) - identifier of card entity `
 
 `> BankAccountID(int) – pointer to an existing bank account `
 
