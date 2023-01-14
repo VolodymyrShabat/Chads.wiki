@@ -116,4 +116,6 @@
 | Unauthorized manipulation with user data | Provide access to database server only for admin users |
 | Deletion of cron tasks, during server crash | Save cron tasks inside database, or inside cloud |
 
+##TOTP Authentication
+![image](https://user-images.githubusercontent.com/57983869/212462627-8fd98b48-e4b4-4929-b481-3d8648699b1e.png)
 
